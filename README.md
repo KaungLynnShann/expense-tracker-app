@@ -1,50 +1,38 @@
-# Welcome to your Expo app 👋
+# Note & Expense Tracker App (IE) 📱
 
-This is an [Expo](https://expo.dev) project created with [`create-expo-app`](https://www.npmjs.com/package/create-expo-app).
+A specialized mobile application for tracking daily expenses and managing personal notes with integrated notification reminders.
 
-## Get started
+## ✨ Features
 
-1. Install dependencies
+* **Expense Management**: Track income and expenditures with a detailed history log.
+* **Visual Insights**: 6-month overview charts to visualize financial trends.
+* **Note System**: Create and manage notes with specific titles and details.
+* **Smart Reminders**: Automated notifications scheduled 15 minutes before the event time.
+* **Theme Support**: Seamless switching between Dark and Light modes.
+* **Native UI**: Custom-themed Date and Time pickers for a professional look.
 
+## 🛠️ Tech Stack
+
+* **Framework**: [Expo](https://expo.dev/) (React Native)
+* **Database**: [Expo SQLite](https://docs.expo.dev/versions/latest/sdk/sqlite/) for local data storage
+* **Navigation**: [Expo Router](https://docs.expo.dev/router/introduction/)
+* **Notifications**: [Expo Notifications](https://docs.expo.dev/versions/latest/sdk/notifications/)
+* **Charts**: [React Native Gifted Charts](https://www.npmjs.com/package/react-native-gifted-charts)
+
+## 🚀 Getting Started
+
+1. **Clone the repository**
    ```bash
-   npm install
-   ```
+   git clone [https://github.com/your-username/note-write.git](https://github.com/KaungLynnShann/note-write.git)
 
-2. Start the app
+   ## 📸 Screenshots
 
-   ```bash
-   npx expo start
-   ```
-
-In the output, you'll find options to open the app in a
-
-- [development build](https://docs.expo.dev/develop/development-builds/introduction/)
-- [Android emulator](https://docs.expo.dev/workflow/android-studio-emulator/)
-- [iOS simulator](https://docs.expo.dev/workflow/ios-simulator/)
-- [Expo Go](https://expo.dev/go), a limited sandbox for trying out app development with Expo
-
-You can start developing by editing the files inside the **app** directory. This project uses [file-based routing](https://docs.expo.dev/router/introduction).
-
-## Get a fresh project
-
-When you're ready, run:
-
-```bash
-npm run reset-project
-```
-
-This command will move the starter code to the **app-example** directory and create a blank **app** directory where you can start developing.
-
-## Learn more
-
-To learn more about developing your project with Expo, look at the following resources:
-
-- [Expo documentation](https://docs.expo.dev/): Learn fundamentals, or go into advanced topics with our [guides](https://docs.expo.dev/guides).
-- [Learn Expo tutorial](https://docs.expo.dev/tutorial/introduction/): Follow a step-by-step tutorial where you'll create a project that runs on Android, iOS, and the web.
-
-## Join the community
-
-Join our community of developers creating universal apps.
-
-- [Expo on GitHub](https://github.com/expo/expo): View our open source platform and contribute.
-- [Discord community](https://chat.expo.dev): Chat with Expo users and ask questions.
+<table>
+  <tr>
+    <td><img src="assets/HomeScreen.png" width="200" alt="Home Screen"></td>
+    <td><img src="assets/NoteCreate.png" width="200" alt="Add Note"></td>
+    <td><img src="assets/TransactionCreate.png" width="200" alt="Add Transaction"></td>
+    <td><img src="assets/CalendarScreen.png" width="200" alt="Calendar Screen"></td>
+    <td><img src="assets/HistoryScreen.png" width="200" alt="History Log"></td> 
+  </tr>
+</table>
