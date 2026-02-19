@@ -29,10 +29,10 @@ A specialized mobile application for tracking daily expenses and managing person
 
 <table>
   <tr>
-    <td><img src="assets/HomeScreen.png" width="200" alt="Home Screen"></td>
-    <td><img src="assets/NoteCreate.png" width="200" alt="Add Note"></td>
-    <td><img src="assets/TransactionCreate.png" width="200" alt="Add Transaction"></td>
-    <td><img src="assets/CalendarScreen.png" width="200" alt="Calendar Screen"></td>
-    <td><img src="assets/HistoryScreen.png" width="200" alt="History Log"></td> 
+    <td><img src="assets/images/HomeScreen.png" width="200" alt="Home Screen"></td>
+    <td><img src="assets/images/NoteCreate.png" width="200" alt="Add Note"></td>
+    <td><img src="assets/images/TransactionCreate.png" width="200" alt="Add Transaction"></td>
+    <td><img src="assets/images/CalendarScreen.png" width="200" alt="Calendar Screen"></td>
+    <td><img src="assets/images/HistoryScreen.png" width="200" alt="History Log"></td> 
   </tr>
 </table>
